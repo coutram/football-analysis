@@ -66,7 +66,7 @@ cat > "$EXPORT_DIR/import_to_atlas_${TIMESTAMP}.js" << 'EOF'
 
 // Connect to your MongoDB Atlas cluster
 // Replace the connection string with your actual MongoDB Atlas URI
-const uri = "mongodb+srv://username:password@cluster.mongodb.net/fantasy_football?retryWrites=true&w=majority";
+// const uri = $MONGODB_URI;
 
 // Import players collection
 db = db.getSiblingDB('fantasy_football');
