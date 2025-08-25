@@ -1,0 +1,62 @@
+# Main Project .gitignore
+# Global ignores for the entire project
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data exports and sensitive data
+data_exports/
+mongodb_exports/
+*.csv
+*.json
+*.xlsx
+
+# Backup files
+*.bak
+*.backup
+
+# Data directory (contains scrapers and local data)
+data/
+
+# But allow important config files
+!backend/package.json
+!backend/vercel.json
+!frontend/package.json
+!frontend/vercel.json
+!backend/env.production.example
+!frontend/env.production.example
